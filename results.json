@@ -1,0 +1,55 @@
+{
+  "config": {
+    "seed": 42,
+    "model": "t5-small",
+    "dataset": [
+      "abisee/cnn_dailymail",
+      "3.0.0"
+    ],
+    "train_n": 20000,
+    "val_n": 1000,
+    "test_n": 1000,
+    "epochs": 2,
+    "learning_rate": 0.0003,
+    "train_batch": 16,
+    "max_input_tokens": 512,
+    "max_summary_tokens": 128,
+    "no_repeat_ngram_size": 3,
+    "selected_num_beams": 4,
+    "val_decode_n": 200
+  },
+  "validation_loss": {
+    "before_finetuning": 2.4809,
+    "after_finetuning": 1.7457
+  },
+  "validation_decoding": {
+    "1": {
+      "rouge1": 41.03,
+      "rouge2": 19.22,
+      "rougeL": 29.34
+    },
+    "4": {
+      "rouge1": 41.92,
+      "rouge2": 20.01,
+      "rougeL": 29.83
+    }
+  },
+  "test_rouge_f1": {
+    "lead3": {
+      "rouge1": 40.31,
+      "rouge2": 17.58,
+      "rougeL": 25.07
+    },
+    "t5_small_pretrained_beam4": {
+      "rouge1": 39.15,
+      "rouge2": 17.47,
+      "rougeL": 27.22
+    },
+    "t5_small_finetuned": {
+      "rouge1": 41.45,
+      "rouge2": 18.96,
+      "rougeL": 28.84
+    }
+  },
+  "training_minutes": 33.5
+}

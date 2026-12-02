@@ -1,0 +1,18 @@
+{
+  "lead3": {
+    "summaries_checked": 50,
+    "with_any_error": 0,
+    "with_any_error_pct": 0.0,
+    "unsupported_statement": 0,
+    "entity_error": 0,
+    "attribution_error": 0
+  },
+  "t5_small_finetuned": {
+    "summaries_checked": 50,
+    "with_any_error": 15,
+    "with_any_error_pct": 30.0,
+    "unsupported_statement": 15,
+    "entity_error": 7,
+    "attribution_error": 7
+  }
+}
